@@ -631,6 +631,51 @@
       "angle": "富士山とエベレストが登山対象としてどのように異なるのか、地形・気候・登山文化の観点から比較し、両者を混同しがちな誤解を解消する。",
       "sourceQuery": "mount fuji compared to mount everest",
       "type": "comparison"
+    },
+    {
+      "slug": "learn-japanese-university-programs-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese college",
+      "title": "Learning Japanese in College: What to Expect",
+      "angle": "大学で日本語を学ぶ際にどのような履修形態や学習の流れがあるのかを説明し、独学や語学学校との違いを整理する。",
+      "sourceQuery": "learn japanese college",
+      "type": "guide"
+    },
+    {
+      "slug": "learn-japanese-browser-extensions-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese extension",
+      "title": "Browser Extensions for Learning Japanese: How to Choose",
+      "angle": "日本語学習に役立つブラウザ拡張機能にはどのような種類があるのかを紹介し、自分の学習目的に合わせて選ぶ際の判断基準を解説する。",
+      "sourceQuery": "learn japanese extension",
+      "type": "comparison"
+    },
+    {
+      "slug": "jr-pass-official-purchase-channels-guide",
+      "pillar": "japan-travel",
+      "keyword": "what is the official japan rail pass website",
+      "title": "How to Identify Official Japan Rail Pass Sales Channels",
+      "angle": "ジャパンレールパスを購入する際に、どの窓口が公式なものかを見分ける方法と、購入前に確認すべきポイントを整理する。",
+      "sourceQuery": "what is the official japan rail pass website",
+      "type": "guide"
+    },
+    {
+      "slug": "massage-etiquette-in-japan-guide",
+      "pillar": "japan-nature",
+      "keyword": "what is proper etiquette when getting a massage",
+      "title": "Massage Etiquette in Japan: What First-Timers Should Know",
+      "angle": "日本でマッサージを受ける際に守るべき基本的なマナーや服装、スタッフとのやり取りの流れを解説する。",
+      "sourceQuery": "what is proper etiquette when getting a massage",
+      "type": "guide"
+    },
+    {
+      "slug": "mount-fuji-crater-walk-guide",
+      "pillar": "japan-nature",
+      "keyword": "mount fuji crater",
+      "title": "Walking Around Mount Fuji's Summit Crater: What to Expect",
+      "angle": "富士山の山頂火口を一周する「お鉢巡り」とはどのような体験なのか、ルートの特徴や体力的な負担、注意すべき点を紹介する。",
+      "sourceQuery": "mount fuji crater",
+      "type": "guide"
     }
   ]
 }
