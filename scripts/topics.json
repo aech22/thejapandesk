@@ -676,6 +676,51 @@
       "angle": "富士山の山頂火口を一周する「お鉢巡り」とはどのような体験なのか、ルートの特徴や体力的な負担、注意すべき点を紹介する。",
       "sourceQuery": "mount fuji crater",
       "type": "guide"
+    },
+    {
+      "slug": "learn-japanese-by-doomscrolling-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese by doomscrolling",
+      "title": "Turn Doomscrolling Into Daily Japanese Practice",
+      "angle": "SNSを無意識にスクロールする時間を、どうすれば日本語学習の習慣に変えられるかを説明し、効果的なアカウントの選び方や集中力を保つ工夫を紹介する。",
+      "sourceQuery": "learn japanese by doomscrolling",
+      "type": "problem"
+    },
+    {
+      "slug": "learn-japanese-mahjong-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese mahjong",
+      "title": "Learn Japanese Through Mahjong: Vocabulary and Culture",
+      "angle": "麻雀を通じてどのように日本語の語彙や表現を学べるのか、日本式ルールの用語をどう覚えればよいかを説明する。",
+      "sourceQuery": "learn japanese mahjong",
+      "type": "guide"
+    },
+    {
+      "slug": "jr-pass-ferry-inclusions-guide",
+      "pillar": "japan-travel",
+      "keyword": "japan rail pass miyajima ferry",
+      "title": "Does the Japan Rail Pass Cover Ferries Like Miyajima?",
+      "angle": "JRパスがどのフェリー路線を対象としているのか、宮島フェリーなど代表的な航路を利用する際にどのような手順を踏めばよいかを説明する。",
+      "sourceQuery": "japan rail pass miyajima ferry",
+      "type": "problem"
+    },
+    {
+      "slug": "jr-pass-account-management-guide",
+      "pillar": "japan-travel",
+      "keyword": "japan rail pass login",
+      "title": "How to Manage Your Japan Rail Pass Account Online",
+      "angle": "オンラインでJRパスのアカウントを作成し、予約情報の確認やログインをどのように進めればよいかを順を追って説明する。",
+      "sourceQuery": "japan rail pass login",
+      "type": "guide"
+    },
+    {
+      "slug": "mount-fuji-nearby-attractions-guide",
+      "pillar": "japan-nature",
+      "keyword": "mount fuji amusement park",
+      "title": "What to Expect at Theme Parks and Attractions Near Mount Fuji",
+      "angle": "富士山周辺の遊園地やアトラクションを訪れる際にどのような体験ができるのか、登山や観光と組み合わせた旅程をどう計画すればよいかを説明する。",
+      "sourceQuery": "mount fuji amusement park",
+      "type": "guide"
     }
   ]
 }
