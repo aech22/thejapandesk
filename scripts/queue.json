@@ -8,12 +8,6 @@
   },
   "pending": [
     {
-      "slug": "mount-fuji-crater-walk-guide",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "learn-japanese-by-doomscrolling-guide",
       "failures": 0,
       "blocked": false,
