@@ -8,12 +8,6 @@
   },
   "pending": [
     {
-      "slug": "learn-japanese-by-doomscrolling-guide",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "learn-japanese-mahjong-guide",
       "failures": 0,
       "blocked": false,
