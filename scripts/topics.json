@@ -721,6 +721,51 @@
       "angle": "富士山周辺の遊園地やアトラクションを訪れる際にどのような体験ができるのか、登山や観光と組み合わせた旅程をどう計画すればよいかを説明する。",
       "sourceQuery": "mount fuji amusement park",
       "type": "guide"
+    },
+    {
+      "slug": "learn-japanese-jlpt-levels-overview",
+      "pillar": "learn-japanese",
+      "keyword": "JLPT levels",
+      "title": "JLPTのN5からN1まで:レベルごとの違いを徹底比較",
+      "angle": "JLPTのN5からN1までの各レベルで求められる知識やスキルの違いを説明し、自分に合った受験レベルをどう選べばよいかを解説する。",
+      "sourceQuery": "sensei learn japanese jlpt",
+      "type": "comparison"
+    },
+    {
+      "slug": "learn-japanese-frequency-word-lists-guide",
+      "pillar": "learn-japanese",
+      "keyword": "frequency word list",
+      "title": "高頻度単語リストで日本語を効率よく学ぶ方法",
+      "angle": "使用頻度の高い単語リストとは何か、なぜ効率的な学習に役立つのか、どのように日々の学習に取り入れるべきかを説明する。",
+      "sourceQuery": "learn japanese high frequency list",
+      "type": "guide"
+    },
+    {
+      "slug": "jr-pass-holder-case-guide",
+      "pillar": "japan-travel",
+      "keyword": "JR pass holder",
+      "title": "JRパスを安全に持ち歩く方法:紛失や破損を防ぐコツ",
+      "angle": "旅行中にJRパスを安全に保管し、紛失や破損を防ぐための具体的な方法と、万が一のトラブル時にどう対応すべきかを説明する。",
+      "sourceQuery": "japan rail pass holder",
+      "type": "guide"
+    },
+    {
+      "slug": "mount-fuji-base-camp-guide",
+      "pillar": "japan-nature",
+      "keyword": "Mount Fuji base camp",
+      "title": "富士山のベースキャンプで知っておくべきこと",
+      "angle": "登山前に滞在するベースキャンプエリアにはどんな施設やサービスがあり、登山者はどのように準備を整えるべきかを説明する。",
+      "sourceQuery": "mount fuji base camp",
+      "type": "guide"
+    },
+    {
+      "slug": "mount-fuji-off-season-guide",
+      "pillar": "japan-nature",
+      "keyword": "Mount Fuji off season",
+      "title": "登山シーズン外の富士山:何ができて何ができないか",
+      "angle": "公式登山シーズンが終わった後の富士山周辺で何が楽しめるのか、またオフシーズンに登ることのリスクや注意点は何かを説明する。",
+      "sourceQuery": "mount fuji december",
+      "type": "essay"
     }
   ]
 }
