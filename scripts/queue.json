@@ -8,12 +8,6 @@
   },
   "pending": [
     {
-      "slug": "jr-pass-account-management-guide",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "mount-fuji-nearby-attractions-guide",
       "failures": 0,
       "blocked": false,
