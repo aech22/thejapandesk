@@ -8,12 +8,6 @@
   },
   "pending": [
     {
-      "slug": "mount-fuji-nearby-attractions-guide",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "learn-japanese-jlpt-levels-overview",
       "failures": 0,
       "blocked": false,
