@@ -766,6 +766,51 @@
       "angle": "公式登山シーズンが終わった後の富士山周辺で何が楽しめるのか、またオフシーズンに登ることのリスクや注意点は何かを説明する。",
       "sourceQuery": "mount fuji december",
       "type": "essay"
+    },
+    {
+      "slug": "learn-japanese-duolingo-review",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese duolingo",
+      "title": "Duolingoで日本語学習は効果的か",
+      "angle": "Duolingoアプリが日本語学習者にとってどの段階まで有効で、どのような限界があるのかを具体的に説明する。",
+      "sourceQuery": "learn japanese duolingo",
+      "type": "comparison"
+    },
+    {
+      "slug": "learn-japanese-ebook-formats-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese ebook",
+      "title": "日本語学習用電子書籍を選ぶときの判断基準",
+      "angle": "PDFやEPUBなど電子書籍フォーマットごとの特徴と、学習目的に応じてどれを選ぶべきかを解説する。",
+      "sourceQuery": "learn japanese ebook",
+      "type": "guide"
+    },
+    {
+      "slug": "learn-japanese-through-cooking",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese cooking",
+      "title": "料理を通じて日本語を身につける方法",
+      "angle": "レシピや調理動画を使って日本語の語彙や表現をどのように自然に習得できるかを具体的な手順で示す。",
+      "sourceQuery": "learn japanese cooking",
+      "type": "guide"
+    },
+    {
+      "slug": "jr-pass-for-japanese-nationals-guide",
+      "pillar": "japan-travel",
+      "keyword": "japan rail pass for japanese citizens",
+      "title": "日本国籍を持つ人はジャパンレールパスを利用できるのか",
+      "angle": "日本国籍保有者がパスを購入・利用する際にどのような条件や制約があるのかを明確に説明する。",
+      "sourceQuery": "japan rail pass for japanese citizens",
+      "type": "problem"
+    },
+    {
+      "slug": "mount-fuji-cloud-formations-guide",
+      "pillar": "japan-nature",
+      "keyword": "mount fuji clouds",
+      "title": "富士山にかかる雲の種類と観察のコツ",
+      "angle": "富士山周辺で見られる特徴的な雲の種類とその発生条件、観察に適した時期や時間帯を解説する。",
+      "sourceQuery": "mount fuji clouds",
+      "type": "essay"
     }
   ]
 }
