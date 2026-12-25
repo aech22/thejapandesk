@@ -811,6 +811,51 @@
       "angle": "富士山周辺で見られる特徴的な雲の種類とその発生条件、観察に適した時期や時間帯を解説する。",
       "sourceQuery": "mount fuji clouds",
       "type": "essay"
+    },
+    {
+      "slug": "learn-japanese-numbers-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese numbers",
+      "title": "How to Learn Japanese Numbers in the Right Order",
+      "angle": "数字の読み方（一般数詞と助数詞の違い、日付・時刻・個数での使い分け）をどの順番で学べば挫折しないかを説明する。",
+      "sourceQuery": "learn japanese numbers",
+      "type": "guide"
+    },
+    {
+      "slug": "jr-pass-fare-calculator-guide",
+      "pillar": "japan-travel",
+      "keyword": "japan rail pass fare calculator",
+      "title": "How to Use a JR Pass Fare Calculator to Plan Your Route",
+      "angle": "運賃計算ツールをどの順番で使い、乗り継ぎや区間を比較しながら自分のルートがパスに見合うかを判断する手順を説明する。",
+      "sourceQuery": "japan rail pass fare calculator",
+      "type": "guide"
+    },
+    {
+      "slug": "mount-fuji-eruption-history-guide",
+      "pillar": "japan-nature",
+      "keyword": "mount fuji eruption history",
+      "title": "The History of Mount Fuji's Eruptions, Explained",
+      "angle": "富士山がどのように噴火を繰り返して現在の姿になったのか、噴火の周期や休止期間の考え方を時系列で解説する。",
+      "sourceQuery": "mount fuji eruption history",
+      "type": "essay"
+    },
+    {
+      "slug": "learn-japanese-family-vocabulary-guide",
+      "pillar": "learn-japanese",
+      "keyword": "learn japanese mother father",
+      "title": "How to Learn Japanese Family Vocabulary Without Confusion",
+      "angle": "母・父など家族を表す言葉が自分の家族か相手の家族かで変わる仕組みを整理し、混乱せずに覚える順序を示す。",
+      "sourceQuery": "learn japanese mother father",
+      "type": "guide"
+    },
+    {
+      "slug": "tokyo-to-kyoto-flight-vs-train-guide",
+      "pillar": "japan-travel",
+      "keyword": "tokyo to kyoto airplane",
+      "title": "Flight or Train from Tokyo to Kyoto: How to Decide",
+      "angle": "飛行機と新幹線のどちらを選ぶべきか、所要時間の感覚や手荷物の扱い、天候リスクなど判断基準を比較して説明する。",
+      "sourceQuery": "tokyo to kyoto airplane",
+      "type": "comparison"
     }
   ]
 }
