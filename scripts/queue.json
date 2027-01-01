@@ -6,12 +6,5 @@
     "blocked": "true になったら人が題材を見直す。自動では復活しない",
     "lastViolations": "最後にゲートで落ちた値。何を書かせてしまったかの手がかり"
   },
-  "pending": [
-    {
-      "slug": "tokyo-to-kyoto-flight-vs-train-guide",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    }
-  ]
+  "pending": []
 }
