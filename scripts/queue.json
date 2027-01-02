@@ -6,5 +6,48 @@
     "blocked": "true になったら人が題材を見直す。自動では復活しない",
     "lastViolations": "最後にゲートで落ちた値。何を書かせてしまったかの手がかり"
   },
-  "pending": []
+  "pending": [
+    {
+      "slug": "learn-japanese-seasonal-study-tools-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "learn-japanese-internet-slang-and-memes-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "learn-japanese-jlpt-n2-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "tokyo-kyoto-nara-itinerary-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "tokyo-to-kyoto-cycling-route-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "mount-fuji-day-trip-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "mount-fuji-trail-amenities-guide",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    }
+  ]
 }
